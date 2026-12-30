@@ -1,0 +1,10 @@
+build/
+.vscode/
+*.output
+*.o
+*.s
+*.ll
+*.out
+*.bc
+core.*
+*.json
